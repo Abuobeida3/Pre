@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"  href="style1.css" >
+    <title>معرض السيارات الفاخرة</title>
+        
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>  معرض السيارات </h1>
+            <p>أفضل تشكيلة من السيارات الجديدة والمستعملة</p>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="new.html">السيارات الجديدة</a></li>
+                <li><a href="used.html">السيارات المستعملة</a></li>
+                <li><a href="Special.html">عروض خاصة</a></li>
+                <li><a href="#footer">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <section class="cars-section">
+        <div class="container">
+            <h2 class="section-title">أحدث السيارات</h2>
+            <div class="cars-grid">
+                <div class="car-card">
+                    <div class="car-img">
+                        <img src="camry.jpg" alt="سيارة 1">
+                    </div>
+                    <div class="car-info">
+                        <h3>تويوتا كامري 2023</h3>
+                        <p>سيارة سيدان فاخرة بتصميم عصري وأداء متميز</p>
+                        <div class="car-specs">
+                            <span><i class="icon">⛽</i> 15 كم/لتر</span>
+                            <span><i class="icon">⚙️</i> أوتوماتيك</span>
+                            <span><i class="icon">👥</i> 5 مقاعد</span>
+                        </div>
+                        <div class="car-price"> 19,209,327  جنيه سوداني</div>
+                        <a href="#" class="btn">تفاصيل أكثر</a>
+                    </div>
+                </div>
+                
+                <div class="car-card">
+                    <div class="car-img">
+                        <img src="patrol.jpg" alt="سيارة 2">
+                    </div>
+                    <div class="car-info">
+                        <h3>نيسان باترول 2023</h3>
+                        <p>سيارة دفع رباعي قوية ومناسبة لجميع الطرق</p>
+                        <div class="car-specs">
+                            <span><i class="icon">⛽</i> 10 كم/لتر</span>
+                            <span><i class="icon">⚙️</i> أوتوماتيك</span>
+                            <span><i class="icon">👥</i> 7 مقاعد</span>
+                        </div>
+                        <div class="car-price"> 1,400,228 جنيه سوداني</div>
+                        <a href="#" class="btn">تفاصيل أكثر</a>
+                    </div>
+                </div>
+                
+                <div class="car-card">
+                    <div class="car-img">
+                        <img src="sonata.jpg" alt="سيارة 3">
+                    </div>
+                    <div class="car-info">
+                        <h3>هيونداي سوناتا 2023</h3>
+                        <p>تصميم أنيق وتقنيات متطورة لراحة القيادة</p>
+                        <div class="car-specs">
+                            <span><i class="icon">⛽</i> 14 كم/لتر</span>
+                            <span><i class="icon">⚙️</i> أوتوماتيك</span>
+                            <span><i class="icon">👥</i> 5 مقاعد</span>
+                        </div>
+                        <div class="car-price">1,760,892. جنيه سوداني </div>
+                        <a href="#" class="btn">تفاصيل أكثر</a>
+                    </div>
+                </div>
+                
+                <div class="car-card">
+                    <div class="car-img">
+                        <img src="lg.jpg" alt="سيارة 4">
+                    </div>
+                    <div class="car-info">
+                        <h3>لكزس LX 2023</h3>
+                        <p>الفخامة والراحة في تجربة قيادة لا مثيل لها</p>
+                        <div class="car-specs">
+                            <span><i class="icon">⛽</i> 8 كم/لتر</span>
+                            <span><i class="icon">⚙️</i> أوتوماتيك</span>
+                            <span><i class="icon">👥</i> 5 مقاعد</span>
+                        </div>
+                        <div class="car-price">270,238,513  جنيه سوداني </div>
+                        <a href="#" class="btn">تفاصيل أكثر</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>عن المعرض</h3>
+                    <p>معرض السيارات الفاخرة يقدم أفضل تشكيلة من السيارات الجديدة والمستعملة بأسعار تنافسية وضمان على جميع السيارات.</p>
+                </div>
+                
+                                <div class="footer-section" id="footer">
+                                <h3>اتصل بنا</h3>
+                                <p>كوستي ، ولاية النيل الابيض</p>
+                                <p> الهاتف: 0129154185 </p>
+                                <p> البريد الالكتروني: wadmouse2@gmail.com</p>
+                                
+                                <form action="contact.php" method="post" class="contact-form">
+                                <input type="text" name="name" placeholder="اسمك" required>
+                                <input type="email" name="email" placeholder="بريدك الإلكتروني" required>
+                                <input type="tel" name="phone" placeholder="هاتفك">
+                                <textarea name="message" placeholder="رسالتك" required></textarea>
+                                <button type="submit" class="btn">إرسال</button>
+                                </form>
+                                </div>
+                
+            </div>
+            
+   <!--   <div class="social-icons">
+                <a href="#">📱</a>
+                <a href="#">💙</a>
+                <a href="#">🐦</a>
+                <a href="#">📸</a>
+            </div>   -->
+            
+            <div class="copyright">
+                <p>تصميم ابوعبيدة حسن موسى</p>
+                <p>جميع الحقوق محفوظة @ 2025</p>
+            </div>
+        </div>
+    </footer>
+</body>
